@@ -1,5 +1,12 @@
 [
  {
+  "num": "022",
+  "title": "If You Could Hear Your Own Brain Deciding",
+  "thumb": "img/ep022.jpg",
+  "url": "https://youtube.com/shorts/afJboX1RCbk?feature=share",
+  "publish_at": "2026-11-28T12:00:00-05:00"
+ },
+ {
   "num": "021",
   "title": "If You Shrank Earth to a Marble",
   "thumb": "img/ep021.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep017.jpg",
   "url": "https://youtube.com/shorts/VKMKmfzcAzI?feature=share",
   "publish_at": "2026-11-23T12:00:00-05:00"
- },
- {
-  "num": "016",
-  "title": "If You Touched Something Colder Than Space",
-  "thumb": "img/ep016.jpg",
-  "url": "https://youtube.com/shorts/nSULouNVwZA?feature=share",
-  "publish_at": "2026-11-22T12:00:00-05:00"
  }
 ]
