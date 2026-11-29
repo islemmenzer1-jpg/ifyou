@@ -1,5 +1,12 @@
 [
  {
+  "num": "023",
+  "title": "If You Walked Into a Cave Painted 40,000 Years Ago",
+  "thumb": "img/ep023.jpg",
+  "url": "https://youtube.com/shorts/OTV_4i6zB7I?feature=share",
+  "publish_at": "2026-11-29T12:00:00-05:00"
+ },
+ {
   "num": "022",
   "title": "If You Could Hear Your Own Brain Deciding",
   "thumb": "img/ep022.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep018.jpg",
   "url": "https://youtube.com/shorts/vnXK57I0VWE?feature=share",
   "publish_at": "2026-11-24T12:00:00-05:00"
- },
- {
-  "num": "017",
-  "title": "If You Could Live Every Life at Once",
-  "thumb": "img/ep017.jpg",
-  "url": "https://youtube.com/shorts/VKMKmfzcAzI?feature=share",
-  "publish_at": "2026-11-23T12:00:00-05:00"
  }
 ]
