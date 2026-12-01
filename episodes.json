@@ -1,5 +1,12 @@
 [
  {
+  "num": "025",
+  "title": "If You Felt Heat From a Chili Pepper",
+  "thumb": "img/ep025.jpg",
+  "url": "https://youtube.com/shorts/8kVdsQIT88Y?feature=share",
+  "publish_at": "2026-12-01T12:00:00-05:00"
+ },
+ {
   "num": "024",
   "title": "If You Taught a Machine to See",
   "thumb": "img/ep024.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep020.jpg",
   "url": "https://youtube.com/shorts/cIw8galbYQk?feature=share",
   "publish_at": "2026-11-26T12:00:00-05:00"
- },
- {
-  "num": "019",
-  "title": "If You Found a Snowflake Exactly Like Another",
-  "thumb": "img/ep019.jpg",
-  "url": "https://youtube.com/shorts/L91SmVd8cOs?feature=share",
-  "publish_at": "2026-11-25T12:00:00-05:00"
  }
 ]
