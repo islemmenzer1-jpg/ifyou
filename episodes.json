@@ -1,5 +1,12 @@
 [
  {
+  "num": "026",
+  "title": "If You Were as Strong as an Ant",
+  "thumb": "img/ep026.jpg",
+  "url": "https://youtube.com/shorts/8QjsoY5tCow?feature=share",
+  "publish_at": "2026-12-02T12:00:00-05:00"
+ },
+ {
   "num": "025",
   "title": "If You Felt Heat From a Chili Pepper",
   "thumb": "img/ep025.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep021.jpg",
   "url": "https://youtube.com/shorts/B3Cxk3oLrpE?feature=share",
   "publish_at": "2026-11-27T12:00:00-05:00"
- },
- {
-  "num": "020",
-  "title": "If You Picked the Oldest Part of You",
-  "thumb": "img/ep020.jpg",
-  "url": "https://youtube.com/shorts/cIw8galbYQk?feature=share",
-  "publish_at": "2026-11-26T12:00:00-05:00"
  }
 ]
