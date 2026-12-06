@@ -1,5 +1,12 @@
 [
  {
+  "num": "027",
+  "title": "If Your Clock Ran Faster on a Mountain",
+  "thumb": "img/ep027.jpg",
+  "url": "https://youtube.com/shorts/S8mX5Px2Xik?feature=share",
+  "publish_at": "2026-12-05T12:00:00-05:00"
+ },
+ {
   "num": "026",
   "title": "If You Were as Strong as an Ant",
   "thumb": "img/ep026.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep022.jpg",
   "url": "https://youtube.com/shorts/afJboX1RCbk?feature=share",
   "publish_at": "2026-11-28T12:00:00-05:00"
- },
- {
-  "num": "021",
-  "title": "If You Shrank Earth to a Marble",
-  "thumb": "img/ep021.jpg",
-  "url": "https://youtube.com/shorts/B3Cxk3oLrpE?feature=share",
-  "publish_at": "2026-11-27T12:00:00-05:00"
  }
 ]
