@@ -1,5 +1,12 @@
 [
  {
+  "num": "028",
+  "title": "If You Raced the Fastest Animal Alive",
+  "thumb": "img/ep028.jpg",
+  "url": "https://youtube.com/shorts/4p4aiVTqYqk?feature=share",
+  "publish_at": "2026-12-06T12:00:00-05:00"
+ },
+ {
   "num": "027",
   "title": "If Your Clock Ran Faster on a Mountain",
   "thumb": "img/ep027.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep023.jpg",
   "url": "https://youtube.com/shorts/OTV_4i6zB7I?feature=share",
   "publish_at": "2026-11-29T12:00:00-05:00"
- },
- {
-  "num": "022",
-  "title": "If You Could Hear Your Own Brain Deciding",
-  "thumb": "img/ep022.jpg",
-  "url": "https://youtube.com/shorts/afJboX1RCbk?feature=share",
-  "publish_at": "2026-11-28T12:00:00-05:00"
  }
 ]
