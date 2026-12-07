@@ -1,5 +1,12 @@
 [
  {
+  "num": "029",
+  "title": "If You Could Predict Tomorrow's Weather Perfectly",
+  "thumb": "img/ep029.jpg",
+  "url": "https://youtube.com/shorts/cQzZoscJ3fE?feature=share",
+  "publish_at": "2026-12-07T12:00:00-05:00"
+ },
+ {
   "num": "028",
   "title": "If You Raced the Fastest Animal Alive",
   "thumb": "img/ep028.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep024.jpg",
   "url": "https://youtube.com/shorts/L8ll4WhS5Uo?feature=share",
   "publish_at": "2026-11-30T12:00:00-05:00"
- },
- {
-  "num": "023",
-  "title": "If You Walked Into a Cave Painted 40,000 Years Ago",
-  "thumb": "img/ep023.jpg",
-  "url": "https://youtube.com/shorts/OTV_4i6zB7I?feature=share",
-  "publish_at": "2026-11-29T12:00:00-05:00"
  }
 ]
