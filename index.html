@@ -3,25 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IF You... — One impossible scenario. Every day.</title>
-<meta name="description" content="Daily 30-second science thought experiments where you are the main character.">
+<title>IF You... — What if you…? One impossible scenario. Every day.</title>
+<meta name="description" content="What if you…? Daily animated science Shorts where you live an impossible scenario, with real physics and real sources.">
 <meta property="og:title" content="IF You... — One impossible scenario. Every day.">
 <meta property="og:image" content="https://islemmenzer1-jpg.github.io/ifyou/img/banner.jpg">
 <meta name="theme-color" content="#0A0A0C">
-<link rel="stylesheet" href="style.css?v=7">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://islemmenzer1-jpg.github.io/ifyou/img/banner.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"IF You...","url":"https://islemmenzer1-jpg.github.io/ifyou/","logo":"https://islemmenzer1-jpg.github.io/ifyou/logo.png","sameAs":["https://www.youtube.com/@IFYouNoir"],"description":"Daily animated science Shorts: what if you lived an impossible scenario?"}</script>
+<link rel="stylesheet" href="style.css?v=8">
 <link rel="icon" href="logo.png">
 </head>
 <body>
+<div id="mark" role="img" aria-label="IF YOU... logo"><img src="img/v5/letters.png" alt=""><span class="mdot"></span></div>
 
 <nav class="top">
-  <a class="brand" href="index.html"><img src="logo.png" alt=""><b>IF YOU<span>...</span></b></a>
+  <a class="brand" href="index.html"><b>IF YOU<span>...</span></b></a>
   <a class="btn small" href="https://www.youtube.com/@IFYouNoir?sub_confirmation=1">Subscribe</a>
 </nav>
 
-<header class="hero">
-  <img class="yfloat" src="img/y_float.png?v=1" alt="Y, the IF YOU... mascot, floating in space">
-  <h1>IF YOU<span>...</span></h1>
-  <p class="lead">One impossible scenario. Every day.</p>
+<header class="hero v5">
+  <div class="markspace" aria-hidden="true"></div>
+  <h1>WHAT <span class="r">IF</span> YOU<span class="r">…?</span></h1>
+  <p class="lead">One impossible scenario. Every day. You live it.</p>
   <div class="cta">
     <a class="btn" href="https://www.youtube.com/@IFYouNoir/shorts">Watch on YouTube</a>
   </div>
@@ -34,17 +38,18 @@
     <div class="eps" id="eps"></div>
   </section>
 
-  <section>
-    <ul class="chips">
-      <li>Space</li><li>AI</li><li>Mind</li><li>Time</li><li>Nature</li>
-      <li>Physics</li><li>History</li><li>Philosophy</li>
-      <li>Body</li><li>Animals</li><li>Ocean</li><li>Food science</li><li>Engineering</li>
-    </ul>
+
+
+  <section class="idea">
+    <h2>Your turn</h2>
+    <p class="big">What's <b>your</b> “What if you…?”</p>
+    <p class="muted">The best ideas become episodes, with your name on them.</p>
+    <a class="btn ghost" href="mailto:islemmenzer1@gmail.com?subject=My%20What%20if%20you%E2%80%A6%3F%20idea">Send your idea</a>
   </section>
 </main>
 
 <footer>
-  <p class="muted small">Real science · Original animation and sound · AI narration</p>
+  <p class="muted small">Real science, 2 sources per fact · Original animation and sound · AI narration</p>
   <p class="muted small">Made by Islem in Algeria, with Y.</p>
   <div class="links">
     <a href="privacy.html">Privacy</a>
@@ -81,6 +86,6 @@ fetch("episodes.json?t=" + Date.now(), {cache: "no-store"}).then(r => r.json()).
   });
 }).catch(() => {});
 </script>
-<script src="bg.js?v=7" defer></script>
+<script src="mark.js?v=1" defer></script>
 </body>
 </html>
