@@ -1,5 +1,12 @@
 [
  {
+  "num": "032",
+  "title": "What If You Were in a Falling Elevator in the Tallest Tower?",
+  "thumb": "img/ep032.jpg",
+  "url": "https://youtube.com/shorts/lh7B9-k8JUU?feature=share",
+  "publish_at": "2026-12-16T12:00:00-05:00"
+ },
+ {
   "num": "031",
   "title": "What If You Shrank to the Size of an Ant in Your Room?",
   "thumb": "img/ep031.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep027.jpg",
   "url": "https://youtube.com/shorts/S8mX5Px2Xik?feature=share",
   "publish_at": "2026-12-05T12:00:00-05:00"
- },
- {
-  "num": "026",
-  "title": "If You Were as Strong as an Ant",
-  "thumb": "img/ep026.jpg",
-  "url": "https://youtube.com/shorts/8QjsoY5tCow?feature=share",
-  "publish_at": "2026-12-02T12:00:00-05:00"
  }
 ]
