@@ -1,5 +1,12 @@
 [
  {
+  "num": "033",
+  "title": "What If You Could Freeze Time for Everyone But You?",
+  "thumb": "img/ep033.jpg",
+  "url": "https://youtube.com/shorts/zafgZQWi-9g?feature=share",
+  "publish_at": "2026-12-17T12:00:00-05:00"
+ },
+ {
   "num": "032",
   "title": "What If You Were in a Falling Elevator in the Tallest Tower?",
   "thumb": "img/ep032.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep028.jpg",
   "url": "https://youtube.com/shorts/4p4aiVTqYqk?feature=share",
   "publish_at": "2026-12-06T12:00:00-05:00"
- },
- {
-  "num": "027",
-  "title": "If Your Clock Ran Faster on a Mountain",
-  "thumb": "img/ep027.jpg",
-  "url": "https://youtube.com/shorts/S8mX5Px2Xik?feature=share",
-  "publish_at": "2026-12-05T12:00:00-05:00"
  }
 ]
