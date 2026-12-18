@@ -1,5 +1,12 @@
 [
  {
+  "num": "034",
+  "title": "What If You Woke Up in a Room With ZERO Friction?",
+  "thumb": "img/ep034.jpg",
+  "url": "https://youtube.com/shorts/Xc08_ZJc030?feature=share",
+  "publish_at": "2026-12-18T12:00:00-05:00"
+ },
+ {
   "num": "033",
   "title": "What If You Could Freeze Time for Everyone But You?",
   "thumb": "img/ep033.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep029.jpg",
   "url": "https://youtube.com/shorts/cQzZoscJ3fE?feature=share",
   "publish_at": "2026-12-07T12:00:00-05:00"
- },
- {
-  "num": "028",
-  "title": "If You Raced the Fastest Animal Alive",
-  "thumb": "img/ep028.jpg",
-  "url": "https://youtube.com/shorts/4p4aiVTqYqk?feature=share",
-  "publish_at": "2026-12-06T12:00:00-05:00"
  }
 ]
