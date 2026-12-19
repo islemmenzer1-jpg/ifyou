@@ -1,5 +1,12 @@
 [
  {
+  "num": "035",
+  "title": "What if you woke up 30 metres tall?",
+  "thumb": "img/ep035.jpg",
+  "url": "https://youtube.com/shorts/9sjKrHIvpnY?feature=share",
+  "publish_at": "2026-12-19T12:00:00-05:00"
+ },
+ {
   "num": "034",
   "title": "What If You Woke Up in a Room With ZERO Friction?",
   "thumb": "img/ep034.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep030.jpg",
   "url": "https://youtube.com/shorts/qx0jj3KUu5Y?feature=share",
   "publish_at": "2026-12-14T12:00:00-05:00"
- },
- {
-  "num": "029",
-  "title": "If You Could Predict Tomorrow's Weather Perfectly",
-  "thumb": "img/ep029.jpg",
-  "url": "https://youtube.com/shorts/cQzZoscJ3fE?feature=share",
-  "publish_at": "2026-12-07T12:00:00-05:00"
  }
 ]
