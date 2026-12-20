@@ -1,5 +1,12 @@
 [
  {
+  "num": "036",
+  "title": "If you dove 100 metres down on one breath",
+  "thumb": "img/ep036.jpg",
+  "url": "https://youtube.com/shorts/1VKJyABQzz8?feature=share",
+  "publish_at": "2026-12-20T12:00:00-05:00"
+ },
+ {
   "num": "035",
   "title": "What if you woke up 30 metres tall?",
   "thumb": "img/ep035.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep031.jpg",
   "url": "https://youtube.com/shorts/TS6s2ziIM20?feature=share",
   "publish_at": "2026-12-15T12:00:00-05:00"
- },
- {
-  "num": "030",
-  "title": "What If You Felt the Earth Stop Spinning for 1 Second?",
-  "thumb": "img/ep030.jpg",
-  "url": "https://youtube.com/shorts/qx0jj3KUu5Y?feature=share",
-  "publish_at": "2026-12-14T12:00:00-05:00"
  }
 ]
