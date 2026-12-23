@@ -1,5 +1,12 @@
 [
  {
+  "num": "039",
+  "title": "If you were struck by lightning, 30,000 °C would hit you",
+  "thumb": "img/ep039.jpg",
+  "url": "https://youtube.com/shorts/pM_kyYBRH7k?feature=share",
+  "publish_at": "2026-12-23T12:00:00-05:00"
+ },
+ {
   "num": "038",
   "title": "If you fell 12,742 km straight through the Earth",
   "thumb": "img/ep038.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep033.jpg",
   "url": "https://youtube.com/shorts/zafgZQWi-9g?feature=share",
   "publish_at": "2026-12-17T12:00:00-05:00"
- },
- {
-  "num": "032",
-  "title": "What If You Were in a Falling Elevator in the Tallest Tower?",
-  "thumb": "img/ep032.jpg",
-  "url": "https://youtube.com/shorts/lh7B9-k8JUU?feature=share",
-  "publish_at": "2026-12-16T12:00:00-05:00"
  }
 ]
