@@ -1,5 +1,12 @@
 [
  {
+  "num": "042",
+  "title": "If you fell into quicksand, you'd only sink halfway",
+  "thumb": "img/ep042.jpg",
+  "url": "https://youtube.com/shorts/65ai4U4Bn_A?feature=share",
+  "publish_at": "2026-12-27T12:00:00-05:00"
+ },
+ {
   "num": "041",
   "title": "If you drifted into space with no suit, 15 seconds",
   "thumb": "img/ep041.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep036.jpg",
   "url": "https://youtube.com/shorts/1VKJyABQzz8?feature=share",
   "publish_at": "2026-12-20T12:00:00-05:00"
- },
- {
-  "num": "035",
-  "title": "What if you woke up 30 metres tall?",
-  "thumb": "img/ep035.jpg",
-  "url": "https://youtube.com/shorts/9sjKrHIvpnY?feature=share",
-  "publish_at": "2026-12-19T12:00:00-05:00"
  }
 ]
