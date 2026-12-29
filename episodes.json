@@ -1,5 +1,12 @@
 [
  {
+  "num": "045",
+  "title": "If You Dropped A Giant Slinky",
+  "thumb": "img/ep045.jpg",
+  "url": "https://youtube.com/shorts/2bGTsfQIJLI?feature=share",
+  "publish_at": "2026-12-29T12:00:00-05:00"
+ },
+ {
   "num": "044",
   "title": "If You Sneezed A Hurricane",
   "thumb": "img/ep044.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep040.jpg",
   "url": "https://youtube.com/shorts/7mZmc3cpRVc?feature=share",
   "publish_at": "2026-12-24T12:00:00-05:00"
- },
- {
-  "num": "039",
-  "title": "If you were struck by lightning, 30,000 °C would hit you",
-  "thumb": "img/ep039.jpg",
-  "url": "https://youtube.com/shorts/pM_kyYBRH7k?feature=share",
-  "publish_at": "2026-12-23T12:00:00-05:00"
  }
 ]
