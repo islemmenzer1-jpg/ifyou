@@ -1,5 +1,12 @@
 [
  {
+  "num": "046",
+  "title": "If You Folded a Paper 42 Times",
+  "thumb": "img/ep046.jpg",
+  "url": "https://youtube.com/shorts/n2-4LaCBH4Y?feature=share",
+  "publish_at": "2026-12-30T12:00:00-05:00"
+ },
+ {
   "num": "045",
   "title": "If You Dropped A Giant Slinky",
   "thumb": "img/ep045.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep041.jpg",
   "url": "https://youtube.com/shorts/KmVMDe7Vqdg?feature=share",
   "publish_at": "2026-12-25T12:00:00-05:00"
- },
- {
-  "num": "040",
-  "title": "If you stayed awake for 11 days straight",
-  "thumb": "img/ep040.jpg",
-  "url": "https://youtube.com/shorts/7mZmc3cpRVc?feature=share",
-  "publish_at": "2026-12-24T12:00:00-05:00"
  }
 ]
