@@ -1,5 +1,12 @@
 [
  {
+  "num": "049",
+  "title": "If You Weighed 83% Less On The Moon",
+  "thumb": "img/ep049.jpg",
+  "url": "https://youtube.com/shorts/YiJDh15QJhQ?feature=share",
+  "publish_at": "2027-01-02T12:00:00-05:00"
+ },
+ {
   "num": "048",
   "title": "If You Flew Closer To The Sun In Winter",
   "thumb": "img/ep048.jpg",
@@ -33,12 +40,5 @@
   "thumb": "img/ep044.jpg",
   "url": "https://youtube.com/shorts/UxJKQlcWpvw?feature=share",
   "publish_at": "2026-12-28T12:00:00-05:00"
- },
- {
-  "num": "043",
-  "title": "He Hiccupped For 68 Years",
-  "thumb": "img/ep043.jpg",
-  "url": "https://youtube.com/shorts/uEcxXmYt_WE?feature=share",
-  "publish_at": "2026-12-27T12:00:00-05:00"
  }
 ]
